@@ -1,0 +1,12 @@
+fastapi[standard]==0.115.0
+pydantic==2.8.0
+SQLAlchemy==2.0.21
+PyMySQL==1.0.3
+python-dotenv==1.0.0
+bcrypt
+cryptography
+httpx==0.28.1
+python-multipart==0.0.20
+faker
+unidecode
+pyjwt
